@@ -1,20 +1,21 @@
-# Privacy Policy for GTA6 Cheat Sheet
+# Privacy Policy for Leonida Guide: Codes & Map
 
 **Effective Date:** December 1, 2026  
 **Last Updated:** December 1, 2026  
-**App Name:** GTA6 Cheat Sheet  
-**Package ID:** `com.dimension.gta6`  
+**Developer:** OpusVale  
+**App Name:** Leonida Guide: Codes & Map  
+**Package ID:** `com.opusvale.leonidaguide`  
 **Contact Email:** [o1o1zzaaqq1@gmail.com](mailto:o1o1zzaaqq1@gmail.com)
 
 ---
 
 ## 1. Introduction
 
-This Privacy Policy explains how **GTA6 Cheat Sheet** ("we," "our," or "us") collects, uses, stores, and shares information when you use our mobile application (the "App").
+This Privacy Policy explains how **OpusVale** ("we," "our," or "us") collects, uses, stores, and shares information when you use **Leonida Guide: Codes & Map** (the "App").
 
 By downloading, installing, or using the App, you agree to the practices described in this Privacy Policy. If you do not agree with this Privacy Policy, please do not use the App and uninstall it from your device.
 
-> **Independent Companion Notice:** GTA6 Cheat Sheet is an unofficial fan-made reference guide, map explorer, and progress tracker. It is not affiliated with, endorsed by, sponsored by, or connected to Rockstar Games or Take-Two Interactive.
+> **Independent Companion Notice:** Leonida Guide: Codes & Map is an unofficial, fan-made reference guide, interactive map explorer, and progress tracker. It is not affiliated with, endorsed by, sponsored by, or connected to Rockstar Games or Take-Two Interactive. All third-party names and trademarks belong to their respective owners. Map tiles and landmark coordinates are credited to `gtadb.org` (CC BY 4.0).
 
 ---
 
@@ -40,11 +41,12 @@ The App stores your preferences and gameplay tracking data locally on your devic
 
 This local data stays on your device and is not synced to any personal user profile.
 
-### C. Advertising & Analytics Data (Collected by Google AdMob)
-The App integrates the **Google Mobile Ads SDK (AdMob)** to show App Open Ads, Banner Ads, and Interstitial Ads. Google and its advertising partners may automatically collect and process:
-- **Advertising Identifiers:** Google Advertising ID (AAID on Android) or equivalent ad identifier.
-- **IP Address & Coarse Location:** Used to determine approximate geographic region (country/city) for ad delivery and fraud prevention.
-- **Ad Interaction & Diagnostic Data:** Ad views, clicks, load latency, crash/error diagnostics, and device/network properties.
+### C. Advertising & Analytics Data (Collected & Shared by Google AdMob)
+The App integrates the **Google Mobile Ads SDK (AdMob)** to show App Open Ads, Banner Ads, and Interstitial Ads. Google and its advertising partners may automatically collect and share:
+- **Device or Other Identifiers:** Google Advertising ID (AAID on Android), App Set ID, or equivalent advertising identifier.
+- **Approximate Location (via IP Address):** Used to estimate general geographic region (country/city) for ad delivery, analytics, and fraud prevention.
+- **App Interactions:** User product interactions such as app launches, taps, ad impressions, ad clicks, and video views.
+- **Crash Logs & Diagnostics:** Technical performance and stability telemetry, including crash logs, app launch times, hang rates, and SDK diagnostics.
 
 ---
 
@@ -110,7 +112,7 @@ Depending on your jurisdiction (including the **EU/UK GDPR**, **California CCPA/
 
 ### How to Delete Your Data:
 1. **Local App Data:** Open the App → **Tracker** → **Reset Progress**, or uninstall the App / clear App Storage from Android Settings.
-2. **Server-Side Device Telemetry Deletion:** Send an email to **[o1o1zzaaqq1@gmail.com](mailto:o1o1zzaaqq1@gmail.com)** with the subject line `"Data Deletion Request - GTA6 Cheat Sheet"` and include your device model or identifier if known. We will verify and permanently delete your device record from our Supabase database within **30 days**.
+2. **Server-Side Device Telemetry Deletion:** Send an email to **[o1o1zzaaqq1@gmail.com](mailto:o1o1zzaaqq1@gmail.com)** with the subject line `"Data Deletion Request - Leonida Guide: Codes & Map"` and include your device model or identifier if known. We will verify and permanently delete your device record from our Supabase database within **30 days**.
 
 ---
 
@@ -136,5 +138,7 @@ We may update this Privacy Policy from time to time to reflect new features, leg
 
 If you have any questions, concerns, or privacy/data deletion requests regarding this Privacy Policy or the App, please contact us:
 
+- **Developer:** OpusVale
 - **Developer Support Email:** [o1o1zzaaqq1@gmail.com](mailto:o1o1zzaaqq1@gmail.com)
-- **App Package:** `com.dimension.gta6`
+- **App Name:** Leonida Guide: Codes & Map
+- **App Package:** `com.opusvale.leonidaguide`
